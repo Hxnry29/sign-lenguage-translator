@@ -1,0 +1,7 @@
+{
+  "name": "LSC Sign Language Translator",
+  "description": "An AI-powered application that uses your camera to interpret Colombian Sign Language (LSC) gestures in real-time, translating them into spoken language.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
